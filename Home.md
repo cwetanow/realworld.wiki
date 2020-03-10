@@ -1,19 +1,5 @@
 # RealWorld API Spec
 
-## Running API tests locally
-
-To locally run the provided Postman collection against your backend, execute:
-
-```
-APIURL=http://localhost:3000/api ./run-api-tests.sh
-```
-
-For more details, see [`run-api-tests.sh`](run-api-tests.sh).
-
-## Considerations for your backend with [CORS](https://en.wikipedia.org/wiki/Cross-origin_resource_sharing)
-
-If the backend is about to run on a different host/port than the frontend, make sure to handle `OPTIONS` too and return correct `Access-Control-Allow-Origin` and `Access-Control-Allow-Headers` (e.g. `Content-Type`).
-
 ### Authentication Header:
 
 `Authorization: Token jwt.token.here`
